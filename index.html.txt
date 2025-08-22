@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THRIVE - Catering Sostenible</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    /* Paleta de colores basada en el logo */
+    :root {
+      --primary-green: #5a8c4f;
+      --light-green: #d5e3c8;
+      --accent-yellow: #f7d95e;
+      --accent-orange: #f27e3c;
+      --white: #fff;
+      --dark-text: #2c3e50;
+      --shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--light-green);
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--white);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--primary-green);
+    }
+
+    .logo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary-green);
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-orange);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1, h2, h3 {
+      color: var(--primary-green);
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    p {
+      text-align: justify;
+      max-width: 800px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background-color: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1.2rem;
+    }
+
+    .card h3 {
+      color: var(--primary-green);
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    .nutritional-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem auto;
+      font-size: 0.9rem;
+    }
+
+    .nutritional-table th,
+    .nutritional-table td {
+      border: 1px solid var(--primary-green);
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    .nutritional-table th {
+      background-color: var(--primary-green);
+      color: var(--white);
+    }
+
+    .footer {
+      background-color: var(--primary-green);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+    }
+
+    .footer p {
+      margin: 0.5rem 0;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="C:\Users\CATTY JIMENEZ\Downloads\Imagen de WhatsApp 2025-08-22 a las 16.25.04_09d293d9.jpg" alt="Logo THRIVE" />
+      <span>THRIVE</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#postres">Postres</a></li>
+        <li><a href="#bebida">Bebida</a></li>
+        <li><a href="#nutricion">Nutrición</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Quiénes Somos -->
+  <section id="quienes-somos">
+    <h1>Somos THRIVE</h1>
+    <p>
+      Somos una empresa de catering sostenible que promueve el consumo responsable y el respeto por el medio ambiente mediante el uso prioritario de ingredientes locales, de temporada y orgánicos, con menús diseñados bajo criterios nutricionales y ambientales, e impulsando la educación alimentaria de forma sostenible entre nuestros clientes.
+    </p>
+  </section>
+
+  <!-- Nuestro Catering -->
+  <section id="catering">
+    <h2>Nuestro Catering</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="C:\Users\CATTY JIMENEZ\Downloads\Imagen de WhatsApp 2025-08-22 a las 16.26.22_bcea7377.jpg" alt="Arepa con vegetales" />
+        <div class="card-content">
+          <h3>Arepa con vegetales, hummus y queso fresco</h3>
+          <p>Una combinación saludable y sabrosa, ideal para quienes buscan opciones veganas y nutritivas.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\CATTY JIMENEZ\Downloads\Imagen de WhatsApp 2025-08-22 a las 16.14.29_02cf062a.jpg" alt="Arepa con hongos" />
+        <div class="card-content">
+          <h3>Arepa con hongos salteados, guacamole, pico de gallo y queso fresco</h3>
+          <p>Rica en fibra y antioxidantes, con un toque de frescura del aguacate y tomate.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\CATTY JIMENEZ\Downloads\Imagen de WhatsApp 2025-08-22 a las 16.20.06_fdc59e17.jpg"Arepa con pollo y aguacate" />
+        <div class="card-content">
+          <h3>Arepa con pollo y aguacate</h3>
+          <p>Proteína magra y grasas saludables en perfecta armonía.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\CATTY JIMENEZ\Downloads\Imagen de WhatsApp 2025-08-22 a las 16.26.22_c39998ef.jpg" alt="Arepa con ensalada de repollo" />
+        <div class="card-content">
+          <h3>Arepa con ensalada de repollo y zanahoria</h3>
+          <p>Ligera, crujiente y rica en vitaminas A y C.</p>
+        </div>
+      </div>
+     
+  </section>
+
+  <!-- Nuestros Postres -->
+  <section id="postres">
+    <h2>Nuestros Postres</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="https://campograndeperu.com/wp-content/uploads/2024/02/galletas-de-avena-y-zanahoria-muestra.jpg" alt="Galletas de avena con zanahoria" />
+        <div class="card-content">
+          <h3>Galletas de avena con zanahoria</h3>
+          <p>Dulces naturales, sin azúcares refinados, ideales para niños y adultos.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://d1uz88p17r663j.cloudfront.net/original/ac0ef76c83e0aa7a13f0f81fb4f72f73_gelatina_con_frutas_y_la_lechera4.jpg"Gelatina de frutas" />
+        <div class="card-content">
+          <h3>Gelatina de frutas</h3>
+          <p>Hecha con jugos naturales y sin aditivos, perfecta para refrescar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nuestra Bebida -->
+  <section id="bebida">
+    <h2>Nuestra Bebida</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="https://www.hola.com/horizon/landscape/4211e4588395-receta-limonada-frutos-rojos-t.jpg" alt="Limonada con hierbabuena y fresa" />
+        <div class="card-content">
+          <h3>Limonada con hierbabuena y fresa</h3>
+          <p>Refrescante, natural y baja en azúcar, con beneficios digestivos y antioxidantes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Información Nutricional -->
+  <section id="nutricion">
+    <h2>Información Nutricional</h2>
+    <p><em>Los siguientes datos son aproximados.</em></p>
+    <table class="nutritional-table">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Calorías</th>
+          <th>Carbohidratos</th>
+          <th>Proteínas</th>
+          <th>Grasas</th>
+          <th>Vitaminas principales</th>
+          <th>Minerales destacados</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Yuca (100 g)</td>
+          <td>110-120</td>
+          <td>27 g</td>
+          <td>0.6 g</td>
+          <td>0.3 g</td>
+          <td>C, B1, B3, B6, B9</td>
+          <td>Potasio, Magnesio, Calcio</td>
+        </tr>
+        <tr>
+          <td>Vegetales asados</td>
+          <td>50-70</td>
+          <td>6-8 g</td>
+          <td>1-2 g</td>
+          <td>2-3 g</td>
+          <td>A, C, K, B9</td>
+          <td>Potasio, Magnesio, Hierro</td>
+        </tr>
+        <tr>
+          <td>Hummus</td>
+          <td>170</td>
+          <td>14 g</td>
+          <td>7 g</td>
+          <td>9 g</td>
+          <td>B6, E, Ácido fólico</td>
+          <td>Hierro, Calcio, Zinc</td>
+        </tr>
+        <tr>
+          <td>Aguacate (30 g)</td>
+          <td>50-60</td>
+          <td>2 g</td>
+          <td>0.4 g</td>
+          <td>6-7 g</td>
+          <td>K, E, C, B5, B6</td>
+          <td>Potasio, Magnesio, Cobre</td>
+        </tr>
+        <tr>
+          <td>Pico de gallo</td>
+          <td>25</td>
+          <td>5 g</td>
+          <td>1 g</td>
+          <td>0.2 g</td>
+          <td>C, A, K</td>
+          <td>Potasio, Fósforo</td>
+        </tr>
+        <tr>
+          <td>Hongos (25-30 g)</td>
+          <td>10-15</td>
+          <td>1-2 g</td>
+          <td>1-2 g</td>
+          <td>0.5 g</td>
+          <td>D, B2, B3</td>
+          <td>Potasio, Selenio, Fósforo</td>
+        </tr>
+        <tr>
+          <td>Avena (20 g)</td>
+          <td>67-78</td>
+          <td>13-15 g</td>
+          <td>2-3 g</td>
+          <td>1-2 g</td>
+          <td>B1, B5</td>
+          <td>Magnesio, Zinc, Hierro</td>
+        </tr>
+        <tr>
+          <td>Zanahoria (10 g)</td>
+          <td>4</td>
+          <td>1 g</td>
+          <td>0.9 g</td>
+          <td>0.2 g</td>
+          <td>A, K, C, B6</td>
+          <td>Magnesio, Potasio</td>
+        </tr>
+        <tr>
+          <td>Miel</td>
+          <td>24-25</td>
+          <td>7-8 g</td>
+          <td>0 g</td>
+          <td>0 g</td>
+          <td>B2, B3, B5 (trazas)</td>
+          <td>Calcio, Potasio, Magnesio</td>
+        </tr>
+        <tr>
+          <td>Semillas/Nueces</td>
+          <td>65</td>
+          <td>1 g</td>
+          <td>15-25 g</td>
+          <td>5-6 g</td>
+          <td>E, B1, B6</td>
+          <td>Magnesio, Zinc, Fósforo, Omega-3</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 THRIVE - Catering Sostenible</p>
+    <p>Donde florece la naturaleza y crece el bienestar</p>
+    <p>Para más información, contacta a través de nuestro correo: info@thrivecatering.com</p>
+  </footer>
+
+</body>
+</html>
